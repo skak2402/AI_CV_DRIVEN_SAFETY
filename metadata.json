@@ -1,0 +1,6 @@
+{
+  "name": "Driver Fatigue & Distraction Detection",
+  "description": "Interactive telemetry dashboard, code generator, and AI copilot for vision-based driver drowsiness and distraction detection in Python.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
